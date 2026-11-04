@@ -1,0 +1,8 @@
+{
+  "title": "Pre-registration and analysis code: reliability of fine-tuned deep learning models for retinal disease recognition on BRSET",
+  "upload_type": "software",
+  "description": "Pre-registered hypotheses, analysis plan, split checksum and analysis code for a study of image quality, camera type, preprocessing, uncertainty and conformal guarantees on the BRSET fundus dataset.",
+  "creators": [{"name": "Abayomi-Alli, Adebayo Adewumi", "affiliation": "Vilnius Gediminas Technical University, Lithuania", "orcid": "0000-0002-3875-1606"}],
+  "keywords": ["diabetic retinopathy", "BRSET", "calibration", "uncertainty", "conformal prediction", "pre-registration"],
+  "access_right": "open"
+}
