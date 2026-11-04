@@ -29,4 +29,6 @@ To verify that a script is unchanged, compute its SHA-256 hash and compare it wi
 
 ## Citation
 
-A DOI is assigned by Zenodo when the release `v1.0-preregistration` is published. Please cite that DOI once it is available.
+Archived at Zenodo: https://doi.org/10.5281/zenodo.23957486 (GitHub release v1.0-preregistration)
+
+Abayomi-Alli, A. (2026). Pre-registration and analysis code: reliability of fine-tuned deep learning models for retinal disease recognition on BRSET [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23957486
