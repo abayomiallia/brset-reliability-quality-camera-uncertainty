@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+splits/
+*.npy
+*.npz
+*.pt
+*.pth
+brset_cache/
+brset_runs/
+runs/
+audit_review_key.csv
+audit_review_form.csv
+stage4_figure19_key.csv
+*_key.csv
+labels.csv
+*.ipynb
+__pycache__/
