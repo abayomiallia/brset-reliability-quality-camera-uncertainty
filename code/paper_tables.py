@@ -64,7 +64,7 @@ class T:
 
 
 def write(t: T, out: Path):
-    t.landscape = t.name != "tableS1_paper"
+    t.landscape = t.name != "tableS1_paper" and not getattr(t, "portrait", False)   # portrait: set t.portrait = True (table12.py)
     n = len(t.head)
     flat = []
     for r in t.rows:
