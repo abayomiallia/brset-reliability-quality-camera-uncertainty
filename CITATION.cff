@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or the registered plan, please cite it as below and cite the paper once published."
+title: "Reliability of retinal disease recognition on BRSET: image quality, camera type and uncertainty (analysis code, pre-registration and change log)"
+version: "v1.1"
+date-released: "2026-12-30"   # EDIT: set to the day you publish the release
+license: MIT
+repository-code: "https://github.com/abayomiallia/brset-reliability-quality-camera-uncertainty"
+authors:
+  - family-names: "Abayomi-Alli"
+    given-names: "Adebayo Adewumi"
+    orcid: "https://orcid.org/0000-0002-3875-1606"
+    affiliation: "Vilnius Gediminas Technical University"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23957486"
+    description: "Pre-registration (v1.0)"
