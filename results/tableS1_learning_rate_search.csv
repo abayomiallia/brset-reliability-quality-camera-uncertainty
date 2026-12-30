@@ -1,0 +1,13 @@
+architecture,learning_rate,best_val_auprc_seed0,gain_vs_default,default_rate,frozen_rate,selected
+ResNet-50,5e-5,0.8023,-0.0656,1e-4,1e-4,False
+ResNet-50,1e-4,0.8679,0.0,1e-4,1e-4,True
+ResNet-50,2e-4,0.8727,0.0048,1e-4,1e-4,False
+DenseNet-121,5e-5,0.8778,0.0017,1e-4,1e-4,False
+DenseNet-121,1e-4,0.8761,0.0,1e-4,1e-4,True
+DenseNet-121,2e-4,0.8833,0.0072,1e-4,1e-4,False
+EfficientNet-B3,5e-5,0.8627,-0.029,1e-4,2e-4,False
+EfficientNet-B3,1e-4,0.8917,0.0,1e-4,2e-4,False
+EfficientNet-B3,2e-4,0.9054,0.0137,1e-4,2e-4,True
+ViT-B/16,5e-5,0.8669,0.0,5e-5,5e-5,True
+ViT-B/16,1e-4,0.8129,-0.054,5e-5,5e-5,False
+ViT-B/16,2e-4,0.6396,-0.2273,5e-5,5e-5,False
